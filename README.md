@@ -64,41 +64,77 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Domain and IP related information such as current and historical WHOIS and DNS records
+SecurityTrails provides comprehensive domain, DNS, WHOIS, and IP intelligence data. It offers current and historical records, enabling security teams to investigate cyber threats, monitor digital assets, and perform forensic analysis. The platform delivers extensive datasets for threat hunting, brand protection, and risk mitigation across the internet.
 
-**Areas:** Security · Public APIs
+**Areas:** Security · Public APIs · API · Cyber Threat Intelligence · Security Data · Attack Surface Intelligence · DNS · WHOIS - Security - Public APIs
 
 ## SecurityTrails on APIs.io
 
 Everything profiled for SecurityTrails is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/securitytrails/](https://apis.io/providers/securitytrails/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (11)
 
-- [SecurityTrails](https://apis.io/apis/securitytrails/securitytrails/) — Domain and IP related information such as current and historical WHOIS and DNS records
+- [SecurityTrails](https://apis.io/apis/securitytrails/securitytrails/) — SecurityTrails provides comprehensive domain, DNS, WHOIS, and IP intelligence data. It offers current and historical records, enabling security teams to…
+- [SecurityTrails Assets API](https://apis.io/apis/securitytrails/securitytrails-assets-api/) — The Assets API from SecurityTrails, for assets.
+- [SecurityTrails Company API](https://apis.io/apis/securitytrails/securitytrails-company-api/) — The Company API from SecurityTrails, for company.
+- [SecurityTrails Downloads API](https://apis.io/apis/securitytrails/securitytrails-downloads-api/) — The Downloads API from SecurityTrails, for downloads.
+- [SecurityTrails Exposures API](https://apis.io/apis/securitytrails/securitytrails-exposures-api/) — The Exposures API from SecurityTrails, for exposures.
+- [SecurityTrails Project API](https://apis.io/apis/securitytrails/securitytrails-project-api/) — The Project API from SecurityTrails, for project.
+- [SecurityTrails Reports API](https://apis.io/apis/securitytrails/securitytrails-reports-api/) — The Reports API from SecurityTrails, for reports.
+- [SecurityTrails Reports Async API](https://apis.io/apis/securitytrails/securitytrails-reports-async-api/) — The Reports Async API from SecurityTrails, for reports async.
+- [SecurityTrails Rules API](https://apis.io/apis/securitytrails/securitytrails-rules-api/) — The Rules API from SecurityTrails, for rules.
+- [SecurityTrails Signatures API](https://apis.io/apis/securitytrails/securitytrails-signatures-api/) — The Signatures API from SecurityTrails, for signatures.
+- [SecurityTrails Tagging API](https://apis.io/apis/securitytrails/securitytrails-tagging-api/) — The Tagging API from SecurityTrails, for tagging.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SecurityTrails Agentic Access](https://apis.io/agentic-access/securitytrails/securitytrails-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Securitytrails Context](https://apis.io/jsonld/securitytrails/securitytrails-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SecurityTrails API Rules](https://apis.io/rules/securitytrails/securitytrails-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Securitytrails Domain Security](https://apis.io/security/securitytrails/securitytrails-domain-security/)
+- [SecurityTrails Authentication](https://apis.io/security/securitytrails/securitytrails-authentication/)
+- [SecurityTrails Domain Security](https://apis.io/security/securitytrails/securitytrails-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://securitytrails.com/corp/apidocs)
+- [Website](https://securitytrails.com/)
+- [Documentation](https://docs.securitytrails.com/)
+- [Getting started](https://docs.securitytrails.com/docs/overview)
+- [API reference](https://docs.securitytrails.com/reference)
+- [Pricing](https://securitytrails.com/corp/pricing)
+- [Support](https://status.securitytrails.io/)
+- [Terms of service](https://securitytrails.com/corp/terms-of-service)
+- [Privacy policy](https://securitytrails.com/corp/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 5.2** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 3.6** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 46.4 |
+| Discoverability | 39.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
@@ -128,8 +164,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/securitytrails/](https://apis.io/providers/securitytrails/).
 
